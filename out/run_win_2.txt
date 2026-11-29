@@ -1,0 +1,2049 @@
+====================================================================================================
+                              THE LAST TRAIN - SIMULATION INITIALIZED
+====================================================================================================
+Choose your starting floor and room : 
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R2 Medical Room
+Energy:    100
+Time:       50
+Score:       0
+Emergency trips left:      0
+Inventory: empty
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [P] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Medical Room
+Things here: 2
+Entities:
+  [%] Medical Kit
+  [$] Emergency Access Card
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[ ] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 0 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HCollected Medical Kit.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R2 Medical Room
+Energy:     99
+Time:       49
+Score:       0
+Emergency trips left:      0
+Inventory: 
+% - Medical Kit
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [P] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Medical Room
+Things here: 1
+Entities:
+  [$] Emergency Access Card
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[ ] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 0 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HCollected Emergency Access Card.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R2 Medical Room
+Energy:     98
+Time:       48
+Score:       0
+Emergency trips left:      3
+Inventory: 
+% - Medical Kit
+$ - Emergency Access Card
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [P] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Medical Room
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[ ] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 0 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F4-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R1 First Aid Station
+Energy:     95
+Time:       46
+Score:       0
+Emergency trips left:      3
+Inventory: 
+% - Medical Kit
+$ - Emergency Access Card
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [P] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        First Aid Station
+Things here: 1
+Entities:
+  [!] Injured Passenger
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[ ] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 0 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HThe passenger is treated and safe.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R1 First Aid Station
+Energy:     94
+Time:       45
+Score:     100
+Emergency trips left:      3
+Inventory: 
+$ - Emergency Access Card
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [P] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        First Aid Station
+Things here: 1
+Entities:
+  [!] Injured Passenger
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 1 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R1 Security Room
+Energy:     92
+Time:       44
+Score:     100
+Emergency trips left:      3
+Inventory: 
+$ - Emergency Access Card
+   R1    R2    R3    R4
+F5 [P] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Security Room
+Things here: 2
+Entities:
+  [7] Clue Digit 7
+  [^] Cabinet / Train Key
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 1 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R2.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R2 Train Boarding Platform
+Energy:     90
+Time:       43
+Score:     100
+Emergency trips left:      3
+Inventory: 
+$ - Emergency Access Card
+   R1    R2    R3    R4
+F5 [ ] D [P] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Train Boarding Platform
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 1 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R3.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R3 Storage Room
+Energy:     88
+Time:       42
+Score:     100
+Emergency trips left:      3
+Inventory: 
+$ - Emergency Access Card
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [P] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Storage Room
+Things here: 1
+Entities:
+  [@] Cat Carrier
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[ ] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 1 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HCollected Cat Carrier.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R3 Storage Room
+Energy:     87
+Time:       41
+Score:     100
+Emergency trips left:      3
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [P] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Storage Room
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 2 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R4.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R4 Observation Deck
+Energy:     84
+Time:       39
+Score:     100
+Emergency trips left:      3
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [P]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Observation Deck
+Things here: 1
+Entities:
+  [&] Observation Token
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 2 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F4-R4.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R4 Office
+Energy:     80
+Time:       36
+Score:     100
+Emergency trips left:      2
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [P]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Office
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 2 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F4-R3.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R3 Maintenance Corridor
+Energy:     78
+Time:       35
+Score:     100
+Emergency trips left:      2
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [P] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Maintenance Corridor
+Things here: 1
+Entities:
+  [2] Clue Digit 2
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[ ] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 2 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[H[2] Clue Digit 2
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R3 Maintenance Corridor
+Energy:     77
+Time:       34
+Score:     110
+Emergency trips left:      2
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [P] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Maintenance Corridor
+Things here: 1
+Entities:
+  [2] Clue Digit 2
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 3 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F4-R4.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F4-R4 Office
+Energy:     75
+Time:       33
+Score:     110
+Emergency trips left:      2
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [P]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Office
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 3 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F2-R4.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F2-R4 Meeting Room
+Energy:     71
+Time:       30
+Score:     110
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [P]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Meeting Room
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 3 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F2-R3.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F2-R3 Lab
+Energy:     69
+Time:       29
+Score:     110
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [P] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Lab
+Things here: 1
+Entities:
+  [\] Emergency Toolkit
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 3 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HCollected Emergency Toolkit.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F2-R3 Lab
+Energy:     84
+Time:       29
+Score:     110
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [P] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Lab
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 3 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F1-R2.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F1-R2 Reception
+Energy:     80
+Time:       26
+Score:     110
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [P]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Reception
+Things here: 1
+Entities:
+  [<] Master Key
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[ ] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 3 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HCollected Master Key.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F1-R2 Reception
+Energy:     79
+Time:       25
+Score:     120
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [P]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Reception
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 4 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F1-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F1-R1 Entrance Lobby
+Energy:     76
+Time:       23
+Score:     120
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [P] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Entrance Lobby
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 4 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F2-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F2-R1 Lounge
+Energy:     74
+Time:       22
+Score:     120
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [P] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Lounge
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 4 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F3-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F3-R1 Stairwell Annex
+Energy:     72
+Time:       21
+Score:     120
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [P] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Stairwell Annex
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 4 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F3-R2.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F3-R2 Security Vestibule
+Energy:     70
+Time:       20
+Score:     120
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [P] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Security Vestibule
+Things here: 2
+Entities:
+  [4] Clue Digit 4
+  [*] Fuse
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[ ] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 4 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[H[4] Clue Digit 4
+[*] Fuse
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F3-R2 Security Vestibule
+Energy:     69
+Time:       19
+Score:     130
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [P] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Security Vestibule
+Things here: 2
+Entities:
+  [4] Clue Digit 4
+  [*] Fuse
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 5 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F3-R3.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F3-R3 Animal Room
+Energy:     66
+Time:       17
+Score:     130
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+@ - Cat Carrier
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [P] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Animal Room
+Things here: 1
+Entities:
+  [~] Cat
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[ ] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 5 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HThe cat is secured in the carrier.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F3-R3 Animal Room
+Energy:     65
+Time:       16
+Score:     230
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [P] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Animal Room
+Things here: 1
+Entities:
+  [~] Cat
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F3-R2.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F3-R2 Security Vestibule
+Energy:     62
+Time:       14
+Score:     230
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [P] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Security Vestibule
+Things here: 2
+Entities:
+  [4] Clue Digit 4
+  [*] Fuse
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F3-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F3-R1 Stairwell Annex
+Energy:     60
+Time:       13
+Score:     230
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [P] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Stairwell Annex
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F2-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F2-R1 Lounge
+Energy:     58
+Time:       12
+Score:     230
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [P] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Lounge
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F1-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F1-R1 Entrance Lobby
+Energy:     56
+Time:       11
+Score:     230
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [P] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Entrance Lobby
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F1-R2.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F1-R2 Reception
+Energy:     53
+Time:        9
+Score:     230
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [P]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Reception
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F2-R3.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F2-R3 Lab
+Energy:     49
+Time:        6
+Score:     230
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [P] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Lab
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F2-R4.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F2-R4 Meeting Room
+Energy:     47
+Time:        5
+Score:     230
+Emergency trips left:      1
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [P]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Meeting Room
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R4.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R4 Observation Deck
+Energy:     43
+Time:        2
+Score:     230
+Emergency trips left:      0
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [P]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Observation Deck
+Things here: 1
+Entities:
+  [&] Observation Token
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HCollected Observation Token.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R4 Observation Deck
+Energy:     43
+Time:       17
+Score:     230
+Emergency trips left:      0
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [ ] W [P]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Observation Deck
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R3.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R3 Storage Room
+Energy:     40
+Time:       15
+Score:     230
+Emergency trips left:      0
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [ ] D [P] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Storage Room
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R2.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R2 Train Boarding Platform
+Energy:     38
+Time:       14
+Score:     230
+Emergency trips left:      0
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [ ] D [P] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Train Boarding Platform
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R1.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R1 Security Room
+Energy:     36
+Time:       13
+Score:     230
+Emergency trips left:      0
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [P] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Security Room
+Things here: 2
+Entities:
+  [7] Clue Digit 7
+  [^] Cabinet / Train Key
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[ ] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 6 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[H[7] Clue Digit 7
+[^] Cabinet / Train Key
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R1 Security Room
+Energy:     35
+Time:       12
+Score:     240
+Emergency trips left:      0
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+   R1    R2    R3    R4
+F5 [P] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Security Room
+Things here: 2
+Entities:
+  [7] Clue Digit 7
+  [^] Cabinet / Train Key
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[X] Clue digit 7 found
+[ ] Cabinet unlocked
+[ ] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 7 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HThe cabinet opens.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R1 Security Room
+Energy:     34
+Time:       11
+Score:     280
+Emergency trips left:      0
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+^ - Cabinet / Train Key
+   R1    R2    R3    R4
+F5 [P] D [ ] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Security Room
+Things here: 1
+Entities:
+  [7] Clue Digit 7
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[X] Clue digit 7 found
+[X] Cabinet unlocked
+[X] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 9 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HMoved to F5-R2.
+
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+                                            STATUS
+====================================================================================================
+Location: F5-R2 Train Boarding Platform
+Energy:     32
+Time:       10
+Score:     280
+Emergency trips left:      0
+Inventory: 
+$ - Emergency Access Card
+< - Master Key
+^ - Cabinet / Train Key
+   R1    R2    R3    R4
+F5 [ ] D [P] D [ ] W [ ]
+    S                 L2
+F4 [ ] W [ ] # [ ] D [ ]
+                      : 
+F3 [ ] X [ ] W [ ] D [ ]
+    S                 : 
+F2 [ ] D [ ]   [ ] D [ ]
+    S     L1    L1      
+F1 [ ] W [ ]   [ ] D [ ]
+D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player 
+Room:        Train Boarding Platform
+Things here: 0
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[X] Clue digit 7 found
+[X] Cabinet unlocked
+[X] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[ ] Train prepared
+[ ] Mission won
+[ ] Mission failed
+Completed : 9 / 16
+Commands: m <f> <r> | i | c <sym> | u <sym> | k <code> | s | l | h | q (h = help)
+> [3J[2J[HYou start the train.
+
+====================================================================================================
+The train pulls out with the passenger and the cat on board.
+MISSION COMPLETE!
+Final score: 480   Energy left: 31   Time left: 9
+====================================================================================================
+                                        OBJECTIVES
+====================================================================================================
+[X] Master Key collected
+[X] Clue digit 4 found
+[X] Clue digit 2 found
+[X] Clue digit 7 found
+[X] Cabinet unlocked
+[X] Train Key acquired
+[ ] Fuse collected
+[ ] Fuse installed
+[ ] Lift Pass collected
+[ ] Lift 2 active
+[X] Passenger rescued
+[X] Cat Carrier collected
+[X] Cat secured
+[X] Train prepared
+[X] Mission won
+[ ] Mission failed
+Completed : 11 / 16
+Full report saved to out/game_summary.txt

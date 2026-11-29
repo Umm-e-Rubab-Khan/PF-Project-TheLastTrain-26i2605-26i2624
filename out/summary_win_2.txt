@@ -1,0 +1,25 @@
+GAME SUMMARY REPORT
+Result: VICTORY
+Final Score: 480
+Remaining Energy: 31
+Remaining Time: 9
+
+OBJECTIVES:
+Master Key collected: DONE
+Clue digit 4 found: DONE
+Clue digit 2 found: DONE
+Clue digit 7 found: DONE
+Cabinet unlocked: DONE
+Train Key acquired: DONE
+Fuse collected: NOT DONE
+Fuse installed: NOT DONE
+Lift Pass collected: NOT DONE
+Lift 2 active: NOT DONE
+Passenger rescued: DONE
+Cat Carrier collected: DONE
+Cat secured: DONE
+Train prepared: DONE
+Mission won: DONE
+Mission failed: NOT DONE
+
+Objectives completed: 11 of 16
