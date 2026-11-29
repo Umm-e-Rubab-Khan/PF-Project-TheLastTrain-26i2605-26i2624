@@ -315,7 +315,7 @@ void runSimulation(int& playerFloor, int& playerRoom, int& energy, int& time, in
         if (!(cin >> command))
             break;
         
-            clearScreen();
+        clearScreen();
 
         if (command == 'm')
         {
