@@ -1,5 +1,6 @@
 #include "util.h"
 #include <iostream>
+#include <iomanip>
 using namespace std;
 
 // Primitive helper utilities, clamping, and screen control
@@ -26,13 +27,13 @@ bool stringEquals(const char* a, const char* b)
 }
 void printHeader(const char* title)
 {
-    for (int i = 0; i < 25; i++) 
+    for (int i = 0; i < 100; i++) 
     {
     cout << "=";
     }
     cout << endl;
-    cout << title << endl;
-    for (int i = 0; i < 25; i++) 
+    cout << setw(50) << title << endl;
+    for (int i = 0; i < 100; i++) 
     {
     cout << "=";
     }
@@ -41,7 +42,7 @@ void printHeader(const char* title)
 
 void clearScreen()
 {
-    cout << "\033[2J\033[H";
+    cout << "\033[3J\033[2J\033[H";
 }
 
 void trimWhitespace(char* str)
