@@ -38,9 +38,9 @@ int main() {
         return 1;
     }
 
-    std::cout << "===========================================\n";
-    std::cout << " THE LAST TRAIN - SIMULATION INITIALIZED   \n";
-    std::cout << "===========================================\n";
+    std::cout << "====================================================================================================\n";
+    std::cout << "                              THE LAST TRAIN - SIMULATION INITIALIZED\n";
+    std::cout << "====================================================================================================\n";
 
     runSimulation(playerFloor, playerRoom, energy, time, score,
                   inventory, inventoryCount, objectives, emergencyTripsLeft,

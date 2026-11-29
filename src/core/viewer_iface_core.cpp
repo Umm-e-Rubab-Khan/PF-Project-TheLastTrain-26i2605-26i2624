@@ -30,23 +30,37 @@ void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int 
 }
 void renderRoomDetails(int floor, int room, const char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM], int entityCount)
 {
-    cout << "Room: " << roomNames[floor - 1][room - 1] << endl;
+    cout << "Room:        " << roomNames[floor - 1][room - 1] << endl;
     cout << "Things here: " << entityCount << endl;
-    if (entityCount > 0)
+        if (entityCount > 0)
     {
-        cout << "Entities: ";
+        cout << "Entities:" << endl;
         for (int i = 0; i < entityCount; i++)
         {
-            cout << roomEntities[floor - 1][room - 1][i] << " ";
+            char symbol = roomEntities[floor - 1][room - 1][i];
+            cout << "  [" << symbol << "] " << getEntityName(symbol) << endl;
         }
-        cout << endl;
     }
-    cout << "Something might be hidden in this room. Inspect to look for it." << endl;
 }
 void renderAsciiBuilding(int playerFloor, int playerRoom)
-{   cout << " 1  2  3  4 " << endl;
+{
+    static char links[NUM_FLOORS][ROOMS_PER_FLOOR - 1];
+    static bool loaded = false;
+
+    if (!loaded)
+    {
+        char entities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM];
+        int counts[NUM_FLOORS][ROOMS_PER_FLOOR];
+        loadBuildingMap("data/building.txt", links, entities, counts);
+        loaded = true;
+    }
+
+    cout << "   R1    R2    R3    R4\n";
+
     for (int floor = NUM_FLOORS; floor >= 1; floor--)
     {
+        cout << "F" << floor << " ";
+
         for (int room = 1; room <= ROOMS_PER_FLOOR; room++)
         {
             if (floor == playerFloor && room == playerRoom)
@@ -57,9 +71,72 @@ void renderAsciiBuilding(int playerFloor, int playerRoom)
             {
                 cout << "[ ]";
             }
+
+            if (room < ROOMS_PER_FLOOR)
+            {
+                char c = links[floor - 1][room - 1];
+
+                if (c == CONN_DOOR)
+                {
+                    cout << " D ";
+                }
+                else if (c == CONN_WINDOW)
+                {
+                    cout << " W ";
+                }
+                else if (c == CONN_SOLID_WALL)
+                {
+                    cout << " # ";
+                }
+                else if (c == CONN_LOCKED_DOOR)
+                {
+                    cout << " X ";
+                }
+                else
+                {
+                    cout << "   ";
+                }
+            }
         }
-        cout << " F" << floor << endl;
+        cout << "\n";
+
+        if (floor > 1)
+        {
+            char gap[30];
+            for (int i = 0; i < 24; i++)
+            {
+                gap[i] = ' ';
+            }
+            gap[24] = '\0';
+
+            if (floor != 4)
+            {
+                gap[4] = 'S';
+            }
+
+            if (floor == 2)
+            {
+                gap[10] = 'L';
+                gap[11] = '1';
+                gap[16] = 'L';
+                gap[17] = '1';
+            }
+
+            if (floor == 5)
+            {
+                gap[22] = 'L';
+                gap[23] = '2';
+            }
+            else if (floor == 4 || floor == 3)
+            {
+                gap[22] = ':';
+            }
+
+            cout << gap << "\n";
+        }
     }
+
+    cout << "D door   W window   # wall   X locked door   S stairs   L1/L2 lifts   P Player \n";
 }
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES])
 {
